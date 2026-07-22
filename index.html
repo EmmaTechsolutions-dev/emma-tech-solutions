@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emma Tech Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+  
+<body>
+  <div id="loader">
+    <div class="spinner"></div>
+    <h1>Emma Tech Solutions</h1>
+    <p>Smart Technology Solutions</p>
+</div>
+<div id="content">
+
+
+  <header>
+
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+    <h1 class="logo">Emma Tech Solutions</h1>
+
+    <button id="themeToggle" class="theme-btn">🌙</button>
+
+</header>
+
+<nav id="menu">
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#booking">Book</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+  <section class="hero-slider">
+
+<div class="slides fade">
+<img src="slide1.jpg">
+</div>
+
+<div class="slides fade">
+<img src="slide2.jpg">
+</div>
+
+<div class="slides fade">
+<img src="slide3.jpg">
+</div>
+
+<div class="hero-text">
+<h2>Emma Tech Solutions</h2>
+<p>Professional Phone Repair, Laptop Repair, Inverter Installation, Website Design, Graphics Design & Video Editing.</p>
+
+<a href="#booking" class="hero-btn">
+Book a Service
+</a>
+
+</div>
+
+</section>
+  
+
+
+
+  <section id="services" class="services">
+
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+
+        <div class="card" onclick="serviceClicked('Phone Repair')">
+            <img src="phone1.jpg" alt="Phone Repair">
+<h3>📱 Phone Repair</h3>
+<p>Professional repair for Android and iPhone devices.</p>
+        </div>
+
+        <div class="card" onclick="serviceClicked('Laptop Repair')">
+          <img src="laptop1.jpg" alt="Phone Repair">
+            <h3>💻 Laptop Repair</h3>
+            <p>Hardware and software troubleshooting.</p>
+        </div>
+
+        <div class="card" onclick="serviceClicked('inverter installation')">
+          <img src="inverter1.jpg" alt="Phone Repair">
+            <h3>⚡ Inverter Installation</h3>
+            <p>Reliable solar and inverter installation services.</p>
+        </div>
+
+      <div class="card" onclick="serviceClicked('Website Design')">
+          <img src="website1.jpg" alt="Phone Repair">
+            <h3>🌐 Website Design</h3>
+            <p>Modern and responsive websites for businesses.</p>
+        </div>
+      
+<div class="card" onclick="serviceClicked('Graphic Design')">
+          <img src="graphic1.jpg" alt="Phone Repair">
+            <h3>♌Graphics Design</h3>
+            <p>Modern Design for businesses.</p>
+        </div>
+
+     <div class="card" onclick="serviceClicked('Video Editing')">
+          <img src="video1.jpg" alt="Phone Repair">
+            <h3>🎥Video Editing</h3>
+            <p>Use Of Modern Software for Clean & Accurate Production.</p>
+        </div>
+    </div>
+
+</>
+
+  <section id="gallery" class="gallery">
+
+<h2>Our Gallery</h2>
+
+<div class="gallery-container">
+
+<img src="phone1.jpg" alt="Phone Repair">
+
+<img src="laptop1.jpg" alt="Laptop Repair">
+
+<img src="inverter1.jpg" alt="Inverter Installation">
+
+<img src="website1.jpg" alt="Website Design">
+
+<img src="graphic1.jpg" alt="Graphics Design">
+
+<img src="video1.jpg" alt="Video Editing">
+
+</div>
+
+</>
+
+<section class="choose">
+  <h2>Why Choose Us?</h2>
+  <div class="service-container">
+    <div class="us">
+  <p>⭐Trusted Service</p>
+  <p>⚡Fast Delivery</p>
+  <p>🛠️Experienced Tehnician</p>
+  <p>💬Excellent Customer Support</p>
+  </div>
+  </div>
+  </section
+
+    <section class="stats">
+
+<h2>Our Achievements</h2>
+
+<div class="stats-container">
+
+<div class="stat">
+<h1 class="counter" data-target="500">0</h1>
+<p>Phones Repaired</p>
+</div>
+
+<div class="stat">
+<h1 class="counter" data-target="150">0</h1>
+<p>Laptops Fixed</p>
+</div>
+
+<div class="stat">
+<h1 class="counter" data-target="100">0</h1>
+<p>Inverter Installations</p>
+</div>
+
+<div class="stat">
+<h1 class="counter" data-target="98">0</h1>
+<p>Customer Satisfaction (%)</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="testimonials">
+
+    <h2>What Our Customers Say</h2>
+
+    <div class="testimonial-card">
+        <p>
+            "Emma Tech Solutions repaired my phone quickly and professionally.
+            Highly recommended!"
+        </p>
+
+        <h4>— Adewale, Osun State</h4>
+    </div>
+
+    <div class="testimonial-card">
+        <p>
+            "Their inverter installation was neat and reliable.
+            Great customer service."
+        </p>
+
+        <h4>— Grace, Ibadan</h4>
+    </div>
+
+</section>
+
+  <section id="booking" class="booking">
+
+<h2>Book a Service</h2>
+
+<form id="bookingForm">
+
+<input type="text"
+id="name"
+placeholder="Full Name"
+required>
+
+<input type="tel"
+id="phone"
+placeholder="Phone Number"
+required>
+
+<select id="service">
+
+<option>Phone Repair</option>
+
+<option>Laptop Repair</option>
+
+<option>Inverter Installation</option>
+
+<option>Website Design</option>
+
+<option>Graphics Design</option>
+
+<option>Video Editing</option>
+
+</select>
+
+<input type="date"
+id="date"
+required>
+
+<textarea
+id="message"
+placeholder="Describe your problem"></textarea>
+
+<button type="submit">
+Book Now
+</button>
+
+</form>
+
+</section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+
+    <p>📞 +234 7075 873 879</p>
+    <p>📧 koladeatadex@gmail.com</p>
+    <p>📍 Osun State, Nigeria</p>
+
+    <a href="https://wa.me/2349057988270" target="_blank" class="whatsapp-btn">
+        Chat on WhatsApp
+    </a>
+</section>
+  <footer>
+    <p>© 2026 Emma Tech Solutions. All Rights Reserved.</p>
+</footer>
+</div>
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img id="lightbox-img">
+</div>
+
+    
+    <a href="https://wa.me/2349057988270"
+   class="floating-whatsapp"
+   target="_blank"
+   title="Chat with us on WhatsApp">
+    💬
+</a>
+
+  
+<button id="topBtn" onclick="topFunction()">⬆</button>
+    
+<script src="script.js"></script>
+  
+</body>
+</html>
